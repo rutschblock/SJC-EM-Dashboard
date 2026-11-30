@@ -1,34 +1,13 @@
 {
   "changeTracking": {
     "initialized": true,
-    "checkedAt": "2026-11-30T13:22:41.011747+00:00",
-    "changes": [
-      {
-        "segment": "US 550, between Animas View Drive (near Durango) and Lime Creek Road (near Coal Bank Pass)",
-        "type": "report_changed",
-        "detail": "Operator report changed from 4 - wet; 9 - icy spots to 3 - dry"
-      },
-      {
-        "segment": "US 550, between Lime Creek (near Coal Bank Pass) and MP 70 (near Molas Divide)",
-        "type": "report_changed",
-        "detail": "Operator report changed from 4 - wet; 9 - icy spots to 3 - dry"
-      },
-      {
-        "segment": "US 550, between County Road 60B (near Molas Divide) and County Road 8 (near South Red Mountain Pass)",
-        "type": "report_changed",
-        "detail": "Operator report changed from 4 - wet; 9 - icy spots to 3 - dry"
-      },
-      {
-        "segment": "US 550, between South Mineral (near South Red Mountain Pass) and White House Vista Lane (1 mile north of the Ouray area)",
-        "type": "report_changed",
-        "detail": "Operator report changed from 4 - wet; 9 - icy spots to 3 - dry"
-      }
-    ],
-    "previousSuccessAt": "2026-11-30T10:30:15.991966+00:00"
+    "checkedAt": "2026-11-30T23:37:22.846552+00:00",
+    "changes": [],
+    "previousSuccessAt": "2026-11-30T13:22:41.011747+00:00"
   },
   "status": "ok",
-  "checkedAt": "2026-11-30T13:22:41.011747+00:00",
-  "lastSuccessAt": "2026-11-30T13:22:41.011747+00:00",
+  "checkedAt": "2026-11-30T23:37:22.846552+00:00",
+  "lastSuccessAt": "2026-11-30T23:37:22.846552+00:00",
   "totalFeatures": 198,
   "routeFeatures": 6,
   "potentiallyTruncated": false,
@@ -68,17 +47,17 @@
           "conditionDescription": "3 - dry",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1796043996072,
-          "confirmationTime": 1796043996072,
-          "endTime": 4949643996072
+          "updateTime": 1796073042037,
+          "confirmationTime": 1796073042037,
+          "endTime": 4949673042037
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Partly cloudy. Wind gusts of up to 11 mph are expected.",
-          "updateTime": 1796042897382,
-          "confirmationTime": 1796043620291,
-          "endTime": 1796065220291
+          "additionalData": "Mostly cloudy. Wind gusts of up to 11 mph are expected.",
+          "updateTime": 1796080253556,
+          "confirmationTime": 1796080253556,
+          "endTime": 1796101853556
         }
       ]
     },
@@ -94,17 +73,17 @@
           "conditionDescription": "3 - dry",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1796043996072,
-          "confirmationTime": 1796043996072,
-          "endTime": 4949643996072
+          "updateTime": 1796073042037,
+          "confirmationTime": 1796073042037,
+          "endTime": 4949673042037
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Partly cloudy. Wind gusts of up to 17 mph are expected.",
-          "updateTime": 1796042897382,
-          "confirmationTime": 1796043620291,
-          "endTime": 1796065220291
+          "additionalData": "Mostly cloudy. Wind gusts of up to 13 mph are expected.",
+          "updateTime": 1796080253556,
+          "confirmationTime": 1796080253556,
+          "endTime": 1796101853556
         }
       ]
     },
@@ -120,17 +99,17 @@
           "conditionDescription": "3 - dry",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1796043996072,
-          "confirmationTime": 1796043996072,
-          "endTime": 4949643996072
+          "updateTime": 1796073042037,
+          "confirmationTime": 1796073042037,
+          "endTime": 4949673042037
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Partly cloudy. Wind gusts of up to 17 mph are expected.",
-          "updateTime": 1796042897382,
-          "confirmationTime": 1796043620291,
-          "endTime": 1796065220291
+          "additionalData": "Mostly cloudy. Wind gusts of up to 13 mph are expected.",
+          "updateTime": 1796080253556,
+          "confirmationTime": 1796080253556,
+          "endTime": 1796101853556
         }
       ]
     },
@@ -145,18 +124,18 @@
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Patchy Blowing Snow. Wind gusts of up to 32 mph are expected.",
-          "updateTime": 1796042897382,
-          "confirmationTime": 1796043620291,
-          "endTime": 1796065220291
+          "additionalData": "Mostly cloudy. Wind gusts of up to 24 mph are expected.",
+          "updateTime": 1796080253556,
+          "confirmationTime": 1796080253556,
+          "endTime": 1796101853556
         },
         {
           "conditionDescription": "3 - dry",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1796043996072,
-          "confirmationTime": 1796043996072,
-          "endTime": 4949643996072
+          "updateTime": 1796073042037,
+          "confirmationTime": 1796073042037,
+          "endTime": 4949673042037
         }
       ]
     },
@@ -172,17 +151,17 @@
           "conditionDescription": "3 - dry",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1796043996072,
-          "confirmationTime": 1796043996072,
-          "endTime": 4949643996072
+          "updateTime": 1796073042037,
+          "confirmationTime": 1796073042037,
+          "endTime": 4949673042037
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
           "additionalData": "Mostly cloudy. Wind gusts of up to 15 mph are expected.",
-          "updateTime": 1796042897382,
-          "confirmationTime": 1796043620291,
-          "endTime": 1796065220291
+          "updateTime": 1796080253556,
+          "confirmationTime": 1796080253556,
+          "endTime": 1796101853556
         }
       ]
     }
