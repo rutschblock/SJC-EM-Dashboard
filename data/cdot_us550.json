@@ -1,13 +1,19 @@
 {
   "changeTracking": {
     "initialized": true,
-    "checkedAt": "2026-12-02T18:09:30.402767+00:00",
-    "changes": [],
-    "previousSuccessAt": "2026-12-02T13:45:47.598244+00:00"
+    "checkedAt": "2026-12-03T16:27:02.252002+00:00",
+    "changes": [
+      {
+        "segment": "US 550, between Animas View Drive (near Durango) and Lime Creek Road (near Coal Bank Pass)",
+        "type": "report_changed",
+        "detail": "Operator report changed from 4-5-21 - wet, rain, scattered showers to 6-8-10 snow, icy, snow packed"
+      }
+    ],
+    "previousSuccessAt": "2026-12-02T18:09:30.402767+00:00"
   },
   "status": "ok",
-  "checkedAt": "2026-12-02T18:09:30.402767+00:00",
-  "lastSuccessAt": "2026-12-02T18:09:30.402767+00:00",
+  "checkedAt": "2026-12-03T16:27:02.252002+00:00",
+  "lastSuccessAt": "2026-12-03T16:27:02.252002+00:00",
   "totalFeatures": 198,
   "routeFeatures": 6,
   "potentiallyTruncated": false,
@@ -44,20 +50,20 @@
       "secondaryMP": 55.7869149410012,
       "currentConditions": [
         {
-          "conditionDescription": "4-5-21 - wet, rain, scattered showers",
+          "conditionDescription": "6-8-10 snow, icy, snow packed",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1796210556522,
-          "confirmationTime": 1796220611144,
-          "endTime": 4949820611144
+          "updateTime": 1796301767904,
+          "confirmationTime": 1796311780263,
+          "endTime": 4949911780263
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Expect Light Snow Showers.  Likelihood of Light Rain Showers. Expect up to 3.5 inches of new snow accumulation. Wind gusts of up to 13 mph are expected.",
-          "updateTime": 1796233656475,
-          "confirmationTime": 1796233656475,
-          "endTime": 1796255256475
+          "additionalData": "Partly cloudy. Wind gusts of up to 14 mph are expected.",
+          "updateTime": 1796312357722,
+          "confirmationTime": 1796312357722,
+          "endTime": 1796333957722
         }
       ]
     },
@@ -73,17 +79,17 @@
           "conditionDescription": "6-8-10 snow, icy, snow packed",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1796210517120,
-          "confirmationTime": 1796220611144,
-          "endTime": 4949820611144
+          "updateTime": 1796301767904,
+          "confirmationTime": 1796311780263,
+          "endTime": 4949911780263
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Expect Light Snow Showers. Expect up to 6 inches of new snow accumulation. Wind gusts of up to 15 mph are expected.",
-          "updateTime": 1796233656475,
-          "confirmationTime": 1796233656475,
-          "endTime": 1796255256475
+          "additionalData": "Mostly cloudy. Expect up to a trace of new snow accumulation. Wind gusts of up to 13 mph are expected.",
+          "updateTime": 1796312357722,
+          "confirmationTime": 1796312357722,
+          "endTime": 1796333957722
         }
       ]
     },
@@ -99,17 +105,17 @@
           "conditionDescription": "6-8-10 snow, icy, snow packed",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1796210245397,
-          "confirmationTime": 1796220611144,
-          "endTime": 4949820611144
+          "updateTime": 1796301767904,
+          "confirmationTime": 1796311780263,
+          "endTime": 4949911780263
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Expect Light Snow Showers. Expect up to 4.5 inches of new snow accumulation. Wind gusts of up to 15 mph are expected.",
-          "updateTime": 1796233656475,
-          "confirmationTime": 1796233656475,
-          "endTime": 1796255256475
+          "additionalData": "Mostly cloudy. Expect up to a trace of new snow accumulation. Wind gusts of up to 13 mph are expected.",
+          "updateTime": 1796312357722,
+          "confirmationTime": 1796312357722,
+          "endTime": 1796333957722
         }
       ]
     },
@@ -122,20 +128,20 @@
       "secondaryMP": 98.118708545585,
       "currentConditions": [
         {
+          "conditionDescription": "forecast text included",
+          "sourceType": "NDFD",
+          "additionalData": "Overcast skies. Expect up to 0.5 inches of new snow accumulation. Wind gusts of up to 19 mph are expected.",
+          "updateTime": 1796312357722,
+          "confirmationTime": 1796312357722,
+          "endTime": 1796333957722
+        },
+        {
           "conditionDescription": "6-8-10 snow, icy, snow packed",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1796210505552,
-          "confirmationTime": 1796220611144,
-          "endTime": 4949820611144
-        },
-        {
-          "conditionDescription": "forecast text included",
-          "sourceType": "NDFD",
-          "additionalData": "Expect Light Snow Showers. Expect up to 4 inches of new snow accumulation. Wind gusts of up to 21 mph are expected.",
-          "updateTime": 1796233656475,
-          "confirmationTime": 1796233656475,
-          "endTime": 1796255256475
+          "updateTime": 1796301767904,
+          "confirmationTime": 1796311780263,
+          "endTime": 4949911780263
         }
       ]
     },
@@ -151,17 +157,17 @@
           "conditionDescription": "6-8-10 snow, icy, snow packed",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1796210525384,
-          "confirmationTime": 1796220611144,
-          "endTime": 4949820611144
+          "updateTime": 1796301767904,
+          "confirmationTime": 1796311780263,
+          "endTime": 4949911780263
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Expect Light Snow Showers. Expect Light Rain Showers. Wind gusts of up to 11 mph are expected.",
-          "updateTime": 1796233656475,
-          "confirmationTime": 1796233656475,
-          "endTime": 1796255256475
+          "additionalData": "Overcast skies. Expect up to a trace of new snow accumulation. Wind gusts of up to 9 mph are expected.",
+          "updateTime": 1796312357722,
+          "confirmationTime": 1796312357722,
+          "endTime": 1796333957722
         }
       ]
     }
