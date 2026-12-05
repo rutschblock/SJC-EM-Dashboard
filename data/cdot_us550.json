@@ -1,13 +1,13 @@
 {
   "changeTracking": {
     "initialized": true,
-    "checkedAt": "2026-12-05T10:32:53.508166+00:00",
+    "checkedAt": "2026-12-05T17:53:43.924483+00:00",
     "changes": [],
-    "previousSuccessAt": "2026-12-05T08:56:11.887355+00:00"
+    "previousSuccessAt": "2026-12-05T10:32:53.508166+00:00"
   },
   "status": "ok",
-  "checkedAt": "2026-12-05T10:32:53.508166+00:00",
-  "lastSuccessAt": "2026-12-05T10:32:53.508166+00:00",
+  "checkedAt": "2026-12-05T17:53:43.924483+00:00",
+  "lastSuccessAt": "2026-12-05T17:53:43.924483+00:00",
   "totalFeatures": 198,
   "routeFeatures": 6,
   "potentiallyTruncated": false,
@@ -47,17 +47,17 @@
           "conditionDescription": "6-8-10 snow, icy, snow packed",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1796455729531,
-          "confirmationTime": 1796466582682,
-          "endTime": 4950066582682
+          "updateTime": 1796481660942,
+          "confirmationTime": 1796481660942,
+          "endTime": 4950081660942
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Mostly cloudy. Expect up to 2.5 inches of new snow accumulation. Wind gusts of up to 9 mph are expected.",
-          "updateTime": 1796465648665,
-          "confirmationTime": 1796466582682,
-          "endTime": 1796488182682
+          "additionalData": "Mostly cloudy. Expect up to a trace of new snow accumulation. Wind gusts of up to 15 mph are expected.",
+          "updateTime": 1796491776992,
+          "confirmationTime": 1796491776992,
+          "endTime": 1796513376992
         }
       ]
     },
@@ -73,17 +73,17 @@
           "conditionDescription": "6-8-10 snow, icy, snow packed",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1796455729531,
-          "confirmationTime": 1796466582682,
-          "endTime": 4950066582682
+          "updateTime": 1796481660942,
+          "confirmationTime": 1796481660942,
+          "endTime": 4950081660942
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Mostly cloudy. Expect up to 3.5 inches of new snow accumulation. Wind gusts of up to 20 mph are expected.",
-          "updateTime": 1796465648665,
-          "confirmationTime": 1796466582682,
-          "endTime": 1796488182682
+          "additionalData": "Mostly cloudy. Expect up to 0.5 inches of new snow accumulation. Wind gusts of up to 13 mph are expected.",
+          "updateTime": 1796491776992,
+          "confirmationTime": 1796491776992,
+          "endTime": 1796513376992
         }
       ]
     },
@@ -99,17 +99,17 @@
           "conditionDescription": "6-8-10 snow, icy, snow packed",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1796455729531,
-          "confirmationTime": 1796466582682,
-          "endTime": 4950066582682
+          "updateTime": 1796481660942,
+          "confirmationTime": 1796481660942,
+          "endTime": 4950081660942
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Mostly cloudy. Expect up to 3.5 inches of new snow accumulation. Wind gusts of up to 20 mph are expected.",
-          "updateTime": 1796465648665,
-          "confirmationTime": 1796466582682,
-          "endTime": 1796488182682
+          "additionalData": "Slight chance of Light Snow Showers. Expect up to 0.5 inches of new snow accumulation. Wind gusts of up to 13 mph are expected.",
+          "updateTime": 1796491776992,
+          "confirmationTime": 1796491776992,
+          "endTime": 1796513376992
         }
       ]
     },
@@ -124,18 +124,18 @@
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Mostly cloudy. Expect up to 2.5 inches of new snow accumulation. Wind gusts of up to 33 mph are expected.",
-          "updateTime": 1796465648665,
-          "confirmationTime": 1796466582682,
-          "endTime": 1796488182682
+          "additionalData": "Chance of Light Snow Showers. Expect up to 0.5 inches of new snow accumulation. Wind gusts of up to 18 mph are expected.",
+          "updateTime": 1796491776992,
+          "confirmationTime": 1796491776992,
+          "endTime": 1796513376992
         },
         {
           "conditionDescription": "6-8-10 snow, icy, snow packed",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1796455729531,
-          "confirmationTime": 1796466582682,
-          "endTime": 4950066582682
+          "updateTime": 1796481660942,
+          "confirmationTime": 1796481660942,
+          "endTime": 4950081660942
         }
       ]
     },
@@ -148,20 +148,20 @@
       "secondaryMP": 130.2166222300553,
       "currentConditions": [
         {
-          "conditionDescription": "forecast text included",
-          "sourceType": "NDFD",
-          "additionalData": "Mostly cloudy. Expect up to 1.5 inches of new snow accumulation. Wind gusts of up to 11 mph are expected.",
-          "updateTime": 1796465648665,
-          "confirmationTime": 1796466582682,
-          "endTime": 1796488182682
-        },
-        {
           "conditionDescription": "6-8-10 snow, icy, snow packed",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1796455729531,
-          "confirmationTime": 1796466582682,
-          "endTime": 4950066582682
+          "updateTime": 1796481660942,
+          "confirmationTime": 1796481660942,
+          "endTime": 4950081660942
+        },
+        {
+          "conditionDescription": "forecast text included",
+          "sourceType": "NDFD",
+          "additionalData": "Chance of Light Snow Showers. Expect up to a trace of new snow accumulation. Wind gusts of up to 14 mph are expected.",
+          "updateTime": 1796491776992,
+          "confirmationTime": 1796491776992,
+          "endTime": 1796513376992
         }
       ]
     }
