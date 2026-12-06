@@ -1,13 +1,13 @@
 {
   "changeTracking": {
     "initialized": true,
-    "checkedAt": "2026-12-06T00:54:58.226098+00:00",
+    "checkedAt": "2026-12-06T07:11:47.335934+00:00",
     "changes": [],
-    "previousSuccessAt": "2026-12-05T23:57:33.265787+00:00"
+    "previousSuccessAt": "2026-12-06T00:54:58.226098+00:00"
   },
   "status": "ok",
-  "checkedAt": "2026-12-06T00:54:58.226098+00:00",
-  "lastSuccessAt": "2026-12-06T00:54:58.226098+00:00",
+  "checkedAt": "2026-12-06T07:11:47.335934+00:00",
+  "lastSuccessAt": "2026-12-06T07:11:47.335934+00:00",
   "totalFeatures": 198,
   "routeFeatures": 6,
   "potentiallyTruncated": false,
@@ -48,16 +48,16 @@
           "sourceType": "OPERATOR",
           "additionalData": null,
           "updateTime": 1796512548859,
-          "confirmationTime": 1796512548859,
-          "endTime": 4950112548859
+          "confirmationTime": 1796538538406,
+          "endTime": 4950138538406
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Mostly clear. Wind gusts of up to 20 mph are expected.",
-          "updateTime": 1796517986991,
-          "confirmationTime": 1796517986991,
-          "endTime": 1796539586991
+          "additionalData": "Patchy Fog. Wind gusts of up to 17 mph are expected.",
+          "updateTime": 1796540283287,
+          "confirmationTime": 1796540283287,
+          "endTime": 1796561883287
         }
       ]
     },
@@ -74,16 +74,16 @@
           "sourceType": "OPERATOR",
           "additionalData": null,
           "updateTime": 1796512548859,
-          "confirmationTime": 1796512548859,
-          "endTime": 4950112548859
+          "confirmationTime": 1796538538406,
+          "endTime": 4950138538406
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
           "additionalData": "Partly cloudy. Wind gusts of up to 14 mph are expected.",
-          "updateTime": 1796517986991,
-          "confirmationTime": 1796517986991,
-          "endTime": 1796539586991
+          "updateTime": 1796540283287,
+          "confirmationTime": 1796540283287,
+          "endTime": 1796561883287
         }
       ]
     },
@@ -100,16 +100,16 @@
           "sourceType": "OPERATOR",
           "additionalData": null,
           "updateTime": 1796512548859,
-          "confirmationTime": 1796512548859,
-          "endTime": 4950112548859
+          "confirmationTime": 1796538538406,
+          "endTime": 4950138538406
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Partly cloudy. Wind gusts of up to 14 mph are expected.",
-          "updateTime": 1796517986991,
-          "confirmationTime": 1796517986991,
-          "endTime": 1796539586991
+          "additionalData": "Patchy Fog. Wind gusts of up to 14 mph are expected.",
+          "updateTime": 1796540283287,
+          "confirmationTime": 1796540283287,
+          "endTime": 1796561883287
         }
       ]
     },
@@ -122,20 +122,20 @@
       "secondaryMP": 98.118708545585,
       "currentConditions": [
         {
+          "conditionDescription": "forecast text included",
+          "sourceType": "NDFD",
+          "additionalData": "Patchy Fog. Wind gusts of up to 14 mph are expected.",
+          "updateTime": 1796540283287,
+          "confirmationTime": 1796540283287,
+          "endTime": 1796561883287
+        },
+        {
           "conditionDescription": "4s-9 - wet in areas, icy spots",
           "sourceType": "OPERATOR",
           "additionalData": null,
           "updateTime": 1796512548859,
-          "confirmationTime": 1796512548859,
-          "endTime": 4950112548859
-        },
-        {
-          "conditionDescription": "forecast text included",
-          "sourceType": "NDFD",
-          "additionalData": "Slight chance of Light Snow Showers. Wind gusts of up to 18 mph are expected.",
-          "updateTime": 1796517986991,
-          "confirmationTime": 1796517986991,
-          "endTime": 1796539586991
+          "confirmationTime": 1796538538406,
+          "endTime": 4950138538406
         }
       ]
     },
@@ -148,20 +148,20 @@
       "secondaryMP": 130.2166222300553,
       "currentConditions": [
         {
+          "conditionDescription": "forecast text included",
+          "sourceType": "NDFD",
+          "additionalData": "Areas of Fog. Slight chance of Light Snow Showers. Wind gusts of up to 4 mph are expected.",
+          "updateTime": 1796540283287,
+          "confirmationTime": 1796540283287,
+          "endTime": 1796561883287
+        },
+        {
           "conditionDescription": "4s-9 - wet in areas, icy spots",
           "sourceType": "OPERATOR",
           "additionalData": null,
           "updateTime": 1796512548859,
-          "confirmationTime": 1796512548859,
-          "endTime": 4950112548859
-        },
-        {
-          "conditionDescription": "forecast text included",
-          "sourceType": "NDFD",
-          "additionalData": "Patchy Fog. Slight chance of Light Snow Showers. Expect up to a trace of new snow accumulation. Wind gusts of up to 7 mph are expected.",
-          "updateTime": 1796517986991,
-          "confirmationTime": 1796517986991,
-          "endTime": 1796539586991
+          "confirmationTime": 1796538538406,
+          "endTime": 4950138538406
         }
       ]
     }
