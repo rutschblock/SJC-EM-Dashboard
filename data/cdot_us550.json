@@ -1,13 +1,34 @@
 {
   "changeTracking": {
     "initialized": true,
-    "checkedAt": "2026-12-10T08:13:32.991119+00:00",
-    "changes": [],
-    "previousSuccessAt": "2026-12-10T05:37:18.915682+00:00"
+    "checkedAt": "2026-12-10T22:23:23.862397+00:00",
+    "changes": [
+      {
+        "segment": "US 550, between Animas View Drive (near Durango) and Lime Creek Road (near Coal Bank Pass)",
+        "type": "report_changed",
+        "detail": "Operator report changed from 9-11 icy spots, snow packed spots to 3 - dry"
+      },
+      {
+        "segment": "US 550, between Lime Creek (near Coal Bank Pass) and MP 70 (near Molas Divide)",
+        "type": "report_changed",
+        "detail": "Operator report changed from 9-11 icy spots, snow packed spots to 3 - dry"
+      },
+      {
+        "segment": "US 550, between County Road 60B (near Molas Divide) and County Road 8 (near South Red Mountain Pass)",
+        "type": "report_changed",
+        "detail": "Operator report changed from 9-11 icy spots, snow packed spots to 3 - dry"
+      },
+      {
+        "segment": "US 550, between South Mineral (near South Red Mountain Pass) and White House Vista Lane (1 mile north of the Ouray area)",
+        "type": "report_changed",
+        "detail": "Operator report changed from 9-11 icy spots, snow packed spots to 3 - dry"
+      }
+    ],
+    "previousSuccessAt": "2026-12-10T08:13:32.991119+00:00"
   },
   "status": "ok",
-  "checkedAt": "2026-12-10T08:13:32.991119+00:00",
-  "lastSuccessAt": "2026-12-10T08:13:32.991119+00:00",
+  "checkedAt": "2026-12-10T22:23:23.862397+00:00",
+  "lastSuccessAt": "2026-12-10T22:23:23.862397+00:00",
   "totalFeatures": 198,
   "routeFeatures": 6,
   "potentiallyTruncated": false,
@@ -44,20 +65,20 @@
       "secondaryMP": 55.7869149410012,
       "currentConditions": [
         {
-          "conditionDescription": "9-11 icy spots, snow packed spots",
+          "conditionDescription": "3 - dry",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1796861119264,
-          "confirmationTime": 1796866520313,
-          "endTime": 4950466520313
+          "updateTime": 1796923023788,
+          "confirmationTime": 1796923023788,
+          "endTime": 4950523023788
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Clear skies. Wind gusts of up to 12 mph are expected.",
-          "updateTime": 1796887336573,
-          "confirmationTime": 1796887336573,
-          "endTime": 1796908936573
+          "additionalData": "Areas of Fog. Wind gusts of up to 11 mph are expected.",
+          "updateTime": 1796939583558,
+          "confirmationTime": 1796939583558,
+          "endTime": 1796961183558
         }
       ]
     },
@@ -70,20 +91,20 @@
       "secondaryMP": 65.88309991558688,
       "currentConditions": [
         {
-          "conditionDescription": "9-11 icy spots, snow packed spots",
+          "conditionDescription": "3 - dry",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1796861119264,
-          "confirmationTime": 1796866520313,
-          "endTime": 4950466520313
+          "updateTime": 1796923023788,
+          "confirmationTime": 1796923023788,
+          "endTime": 4950523023788
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Clear skies. Wind gusts of up to 14 mph are expected.",
-          "updateTime": 1796887336573,
-          "confirmationTime": 1796887336573,
-          "endTime": 1796908936573
+          "additionalData": "Clear skies. Wind gusts of up to 10 mph are expected.",
+          "updateTime": 1796939583558,
+          "confirmationTime": 1796939583558,
+          "endTime": 1796961183558
         }
       ]
     },
@@ -96,20 +117,20 @@
       "secondaryMP": 74.88257952888567,
       "currentConditions": [
         {
-          "conditionDescription": "9-11 icy spots, snow packed spots",
+          "conditionDescription": "3 - dry",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1796861119264,
-          "confirmationTime": 1796866520313,
-          "endTime": 4950466520313
+          "updateTime": 1796923023788,
+          "confirmationTime": 1796923023788,
+          "endTime": 4950523023788
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Clear skies. Wind gusts of up to 13 mph are expected.",
-          "updateTime": 1796887336573,
-          "confirmationTime": 1796887336573,
-          "endTime": 1796908936573
+          "additionalData": "Clear skies. Wind gusts of up to 9 mph are expected.",
+          "updateTime": 1796939583558,
+          "confirmationTime": 1796939583558,
+          "endTime": 1796961183558
         }
       ]
     },
@@ -125,17 +146,17 @@
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
           "additionalData": "Clear skies. Wind gusts of up to 14 mph are expected.",
-          "updateTime": 1796887336573,
-          "confirmationTime": 1796887336573,
-          "endTime": 1796908936573
+          "updateTime": 1796939583558,
+          "confirmationTime": 1796939583558,
+          "endTime": 1796961183558
         },
         {
-          "conditionDescription": "9-11 icy spots, snow packed spots",
+          "conditionDescription": "3 - dry",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1796861119264,
-          "confirmationTime": 1796866520313,
-          "endTime": 4950466520313
+          "updateTime": 1796923023788,
+          "confirmationTime": 1796923023788,
+          "endTime": 4950523023788
         }
       ]
     },
@@ -151,17 +172,17 @@
           "conditionDescription": "3 - dry",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1796861123617,
-          "confirmationTime": 1796866520313,
-          "endTime": 4950466520313
+          "updateTime": 1796923023788,
+          "confirmationTime": 1796923023788,
+          "endTime": 4950523023788
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Clear skies. Wind gusts of up to 7 mph are expected.",
-          "updateTime": 1796887336573,
-          "confirmationTime": 1796887336573,
-          "endTime": 1796908936573
+          "additionalData": "Clear skies. Wind gusts of up to 12 mph are expected.",
+          "updateTime": 1796939583558,
+          "confirmationTime": 1796939583558,
+          "endTime": 1796961183558
         }
       ]
     }
