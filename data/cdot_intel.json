@@ -1,16 +1,14 @@
 {
   "alerts": {
-    "attemptedAt": "2026-12-10T08:13:35Z",
-    "checkedAt": "2026-12-09T04:43:00Z",
-    "error": "HTTP Error 504: Gateway Time-out",
+    "checkedAt": "2026-12-11T01:57:52Z",
+    "error": null,
     "features": [],
-    "status": "error",
+    "status": "ok",
     "truncated": false
   },
   "weather": {
-    "attemptedAt": "2026-12-10T08:13:35Z",
-    "checkedAt": "2026-12-09T04:43:00Z",
-    "error": "HTTP Error 504: Gateway Time-out",
+    "checkedAt": "2026-12-11T01:57:52Z",
+    "error": null,
     "features": [
       {
         "created_date": 1574305768000,
@@ -178,7 +176,7 @@
         "ws_windgustdiricon": "/images/directionArrows/wnd_dir_arrw_fr_s_7x8.gif"
       }
     ],
-    "status": "error",
+    "status": "ok",
     "truncated": false
   }
 }
