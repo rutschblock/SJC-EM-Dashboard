@@ -1,13 +1,24 @@
 {
   "changeTracking": {
     "initialized": true,
-    "checkedAt": "2026-12-13T09:33:02.391872+00:00",
-    "changes": [],
-    "previousSuccessAt": "2026-12-13T01:30:31.678632+00:00"
+    "checkedAt": "2026-12-13T14:58:40.521405+00:00",
+    "changes": [
+      {
+        "segment": "US 550, between County Road 60B (near Molas Divide) and County Road 8 (near South Red Mountain Pass)",
+        "type": "report_changed",
+        "detail": "Operator report changed from 3 - dry to 6-8-10 snow, icy, snow packed"
+      },
+      {
+        "segment": "US 550, between South Mineral (near South Red Mountain Pass) and White House Vista Lane (1 mile north of the Ouray area)",
+        "type": "report_changed",
+        "detail": "Operator report changed from 3 - dry to 6-8-10 snow, icy, snow packed"
+      }
+    ],
+    "previousSuccessAt": "2026-12-13T09:33:02.391872+00:00"
   },
   "status": "ok",
-  "checkedAt": "2026-12-13T09:33:02.391872+00:00",
-  "lastSuccessAt": "2026-12-13T09:33:02.391872+00:00",
+  "checkedAt": "2026-12-13T14:58:40.521405+00:00",
+  "lastSuccessAt": "2026-12-13T14:58:40.521405+00:00",
   "totalFeatures": 198,
   "routeFeatures": 6,
   "potentiallyTruncated": false,
@@ -48,16 +59,16 @@
           "sourceType": "OPERATOR",
           "additionalData": null,
           "updateTime": 1797107745097,
-          "confirmationTime": 1797153592299,
-          "endTime": 4950753592299
+          "confirmationTime": 1797165374408,
+          "endTime": 4950765374408
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Clear skies. Wind gusts of up to 26 mph are expected.",
-          "updateTime": 1797152338761,
-          "confirmationTime": 1797153592299,
-          "endTime": 1797175192299
+          "additionalData": "Clear skies. Wind gusts of up to 24 mph are expected.",
+          "updateTime": 1797171068648,
+          "confirmationTime": 1797171068648,
+          "endTime": 1797192668648
         }
       ]
     },
@@ -74,16 +85,16 @@
           "sourceType": "OPERATOR",
           "additionalData": null,
           "updateTime": 1797107745097,
-          "confirmationTime": 1797153592299,
-          "endTime": 4950753592299
+          "confirmationTime": 1797165374408,
+          "endTime": 4950765374408
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Mostly clear. Wind gusts of up to 20 mph are expected.",
-          "updateTime": 1797152338761,
-          "confirmationTime": 1797153592299,
-          "endTime": 1797175192299
+          "additionalData": "Mostly clear. Wind gusts of up to 19 mph are expected.",
+          "updateTime": 1797171068648,
+          "confirmationTime": 1797171068648,
+          "endTime": 1797192668648
         }
       ]
     },
@@ -96,20 +107,20 @@
       "secondaryMP": 74.88257952888567,
       "currentConditions": [
         {
-          "conditionDescription": "3 - dry",
+          "conditionDescription": "6-8-10 snow, icy, snow packed",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1797107745097,
-          "confirmationTime": 1797153592299,
-          "endTime": 4950753592299
+          "updateTime": 1797157919950,
+          "confirmationTime": 1797165374408,
+          "endTime": 4950765374408
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Mostly clear. Wind gusts of up to 20 mph are expected.",
-          "updateTime": 1797152338761,
-          "confirmationTime": 1797153592299,
-          "endTime": 1797175192299
+          "additionalData": "Mostly clear. Wind gusts of up to 19 mph are expected.",
+          "updateTime": 1797171068648,
+          "confirmationTime": 1797171068648,
+          "endTime": 1797192668648
         }
       ]
     },
@@ -124,18 +135,18 @@
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Mostly cloudy. Expect up to a trace of new snow accumulation. Wind gusts of up to 19 mph are expected.",
-          "updateTime": 1797152338761,
-          "confirmationTime": 1797153592299,
-          "endTime": 1797175192299
+          "additionalData": "Mostly cloudy. Wind gusts of up to 19 mph are expected.",
+          "updateTime": 1797171068648,
+          "confirmationTime": 1797171068648,
+          "endTime": 1797192668648
         },
         {
-          "conditionDescription": "3 - dry",
+          "conditionDescription": "6-8-10 snow, icy, snow packed",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1797107745097,
-          "confirmationTime": 1797153592299,
-          "endTime": 4950753592299
+          "updateTime": 1797157919950,
+          "confirmationTime": 1797165374408,
+          "endTime": 4950765374408
         }
       ]
     },
@@ -152,16 +163,16 @@
           "sourceType": "OPERATOR",
           "additionalData": null,
           "updateTime": 1797107745097,
-          "confirmationTime": 1797153592299,
-          "endTime": 4950753592299
+          "confirmationTime": 1797165374408,
+          "endTime": 4950765374408
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Areas of Fog. Expect up to 0.5 inches of new snow accumulation. Wind gusts of up to 7 mph are expected.",
-          "updateTime": 1797152338761,
-          "confirmationTime": 1797153592299,
-          "endTime": 1797175192299
+          "additionalData": "Mostly cloudy. Wind gusts of up to 7 mph are expected.",
+          "updateTime": 1797171068648,
+          "confirmationTime": 1797171068648,
+          "endTime": 1797192668648
         }
       ]
     }
