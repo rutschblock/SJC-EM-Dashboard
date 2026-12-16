@@ -1,13 +1,13 @@
 {
   "alerts": {
-    "checkedAt": "2026-12-15T16:59:51Z",
+    "checkedAt": "2026-12-16T07:59:08Z",
     "error": null,
     "features": [],
     "status": "ok",
     "truncated": false
   },
   "weather": {
-    "checkedAt": "2026-12-15T16:59:51Z",
+    "checkedAt": "2026-12-16T07:59:08Z",
     "error": null,
     "features": [
       {
