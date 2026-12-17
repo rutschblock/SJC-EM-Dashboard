@@ -1,13 +1,13 @@
 {
   "changeTracking": {
     "initialized": true,
-    "checkedAt": "2026-12-17T03:28:17.394614+00:00",
+    "checkedAt": "2026-12-17T07:07:34.471842+00:00",
     "changes": [],
-    "previousSuccessAt": "2026-12-17T00:52:53.285483+00:00"
+    "previousSuccessAt": "2026-12-17T03:28:17.394614+00:00"
   },
   "status": "ok",
-  "checkedAt": "2026-12-17T03:28:17.394614+00:00",
-  "lastSuccessAt": "2026-12-17T03:28:17.394614+00:00",
+  "checkedAt": "2026-12-17T07:07:34.471842+00:00",
+  "lastSuccessAt": "2026-12-17T07:07:34.471842+00:00",
   "totalFeatures": 198,
   "routeFeatures": 6,
   "potentiallyTruncated": false,
@@ -44,20 +44,20 @@
       "secondaryMP": 55.7869149410012,
       "currentConditions": [
         {
-          "conditionDescription": "forecast text included",
-          "sourceType": "NDFD",
-          "additionalData": "Mostly clear. Wind gusts of up to 13 mph are expected.",
-          "updateTime": 1797477104263,
-          "confirmationTime": 1797477104263,
-          "endTime": 1797498704263
-        },
-        {
           "conditionDescription": "7-9-11 - slushy, icy spots, snow packed spots",
           "sourceType": "OPERATOR",
           "additionalData": null,
           "updateTime": 1797465184328,
           "confirmationTime": 1797469258510,
           "endTime": 4951069258510
+        },
+        {
+          "conditionDescription": "forecast text included",
+          "sourceType": "NDFD",
+          "additionalData": "Partly cloudy. Wind gusts of up to 10 mph are expected.",
+          "updateTime": 1797488263409,
+          "confirmationTime": 1797488263409,
+          "endTime": 1797509863409
         }
       ]
     },
@@ -80,10 +80,10 @@
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Mostly clear. Wind gusts of up to 14 mph are expected.",
-          "updateTime": 1797477104263,
-          "confirmationTime": 1797477104263,
-          "endTime": 1797498704263
+          "additionalData": "Partly cloudy. Wind gusts of up to 12 mph are expected.",
+          "updateTime": 1797488263409,
+          "confirmationTime": 1797488263409,
+          "endTime": 1797509863409
         }
       ]
     },
@@ -106,10 +106,10 @@
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Mostly clear. Wind gusts of up to 13 mph are expected.",
-          "updateTime": 1797477104263,
-          "confirmationTime": 1797477104263,
-          "endTime": 1797498704263
+          "additionalData": "Partly cloudy. Wind gusts of up to 10 mph are expected.",
+          "updateTime": 1797488263409,
+          "confirmationTime": 1797488263409,
+          "endTime": 1797509863409
         }
       ]
     },
@@ -124,10 +124,10 @@
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Mostly clear. Wind gusts of up to 15 mph are expected.",
-          "updateTime": 1797477104263,
-          "confirmationTime": 1797477104263,
-          "endTime": 1797498704263
+          "additionalData": "Partly cloudy. Wind gusts of up to 13 mph are expected.",
+          "updateTime": 1797488263409,
+          "confirmationTime": 1797488263409,
+          "endTime": 1797509863409
         },
         {
           "conditionDescription": "7-9-11 - slushy, icy spots, snow packed spots",
@@ -158,10 +158,10 @@
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Mostly clear. Wind gusts of up to 9 mph are expected.",
-          "updateTime": 1797477104263,
-          "confirmationTime": 1797477104263,
-          "endTime": 1797498704263
+          "additionalData": "Partly cloudy. Wind gusts of up to 9 mph are expected.",
+          "updateTime": 1797488263409,
+          "confirmationTime": 1797488263409,
+          "endTime": 1797509863409
         }
       ]
     }
