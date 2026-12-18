@@ -1,13 +1,13 @@
 {
   "changeTracking": {
     "initialized": true,
-    "checkedAt": "2026-12-18T17:50:18.674355+00:00",
+    "checkedAt": "2026-12-18T20:27:42.627313+00:00",
     "changes": [],
-    "previousSuccessAt": "2026-12-18T15:42:17.173397+00:00"
+    "previousSuccessAt": "2026-12-18T17:50:18.674355+00:00"
   },
   "status": "ok",
-  "checkedAt": "2026-12-18T17:50:18.674355+00:00",
-  "lastSuccessAt": "2026-12-18T17:50:18.674355+00:00",
+  "checkedAt": "2026-12-18T20:27:42.627313+00:00",
+  "lastSuccessAt": "2026-12-18T20:27:42.627313+00:00",
   "totalFeatures": 198,
   "routeFeatures": 6,
   "potentiallyTruncated": false,
@@ -47,17 +47,17 @@
           "conditionDescription": "3 - dry",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1797607407621,
-          "confirmationTime": 1797607407621,
-          "endTime": 4951207407621
+          "updateTime": 1797622365699,
+          "confirmationTime": 1797625534576,
+          "endTime": 4951225534576
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Clear skies. Wind gusts of up to 15 mph are expected.",
-          "updateTime": 1797615551674,
-          "confirmationTime": 1797615551674,
-          "endTime": 1797637151674
+          "additionalData": "Mostly clear. Wind gusts of up to 15 mph are expected.",
+          "updateTime": 1797623057174,
+          "confirmationTime": 1797625534576,
+          "endTime": 1797647134576
         }
       ]
     },
@@ -73,17 +73,17 @@
           "conditionDescription": "3 - dry",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1797607407621,
-          "confirmationTime": 1797607407621,
-          "endTime": 4951207407621
+          "updateTime": 1797622365699,
+          "confirmationTime": 1797625534576,
+          "endTime": 4951225534576
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Clear skies. Wind gusts of up to 20 mph are expected.",
-          "updateTime": 1797615551674,
-          "confirmationTime": 1797615551674,
-          "endTime": 1797637151674
+          "additionalData": "Mostly clear. Wind gusts of up to 19 mph are expected.",
+          "updateTime": 1797623057174,
+          "confirmationTime": 1797625534576,
+          "endTime": 1797647134576
         }
       ]
     },
@@ -99,17 +99,17 @@
           "conditionDescription": "3 - dry",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1797607407621,
-          "confirmationTime": 1797607407621,
-          "endTime": 4951207407621
+          "updateTime": 1797622365699,
+          "confirmationTime": 1797625534576,
+          "endTime": 4951225534576
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Clear skies. Wind gusts of up to 20 mph are expected.",
-          "updateTime": 1797615551674,
-          "confirmationTime": 1797615551674,
-          "endTime": 1797637151674
+          "additionalData": "Mostly clear. Wind gusts of up to 19 mph are expected.",
+          "updateTime": 1797623057174,
+          "confirmationTime": 1797625534576,
+          "endTime": 1797647134576
         }
       ]
     },
@@ -122,20 +122,20 @@
       "secondaryMP": 98.118708545585,
       "currentConditions": [
         {
-          "conditionDescription": "forecast text included",
-          "sourceType": "NDFD",
-          "additionalData": "Clear skies. Wind gusts of up to 21 mph are expected.",
-          "updateTime": 1797615551674,
-          "confirmationTime": 1797615551674,
-          "endTime": 1797637151674
-        },
-        {
           "conditionDescription": "3 - dry",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1797607407621,
-          "confirmationTime": 1797607407621,
-          "endTime": 4951207407621
+          "updateTime": 1797622365699,
+          "confirmationTime": 1797625534576,
+          "endTime": 4951225534576
+        },
+        {
+          "conditionDescription": "forecast text included",
+          "sourceType": "NDFD",
+          "additionalData": "Mostly clear. Wind gusts of up to 21 mph are expected.",
+          "updateTime": 1797623057174,
+          "confirmationTime": 1797625534576,
+          "endTime": 1797647134576
         }
       ]
     },
@@ -151,17 +151,17 @@
           "conditionDescription": "3 - dry",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1797607407621,
-          "confirmationTime": 1797607407621,
-          "endTime": 4951207407621
+          "updateTime": 1797622365699,
+          "confirmationTime": 1797625534576,
+          "endTime": 4951225534576
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
           "additionalData": "Mostly clear. Wind gusts of up to 9 mph are expected.",
-          "updateTime": 1797615551674,
-          "confirmationTime": 1797615551674,
-          "endTime": 1797637151674
+          "updateTime": 1797623057174,
+          "confirmationTime": 1797625534576,
+          "endTime": 1797647134576
         }
       ]
     }
