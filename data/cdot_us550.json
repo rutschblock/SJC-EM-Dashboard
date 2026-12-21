@@ -1,13 +1,13 @@
 {
   "changeTracking": {
     "initialized": true,
-    "checkedAt": "2026-12-21T08:43:20.783255+00:00",
+    "checkedAt": "2026-12-21T17:50:00.961802+00:00",
     "changes": [],
-    "previousSuccessAt": "2026-12-21T07:48:38.193897+00:00"
+    "previousSuccessAt": "2026-12-21T08:43:20.783255+00:00"
   },
   "status": "ok",
-  "checkedAt": "2026-12-21T08:43:20.783255+00:00",
-  "lastSuccessAt": "2026-12-21T08:43:20.783255+00:00",
+  "checkedAt": "2026-12-21T17:50:00.961802+00:00",
+  "lastSuccessAt": "2026-12-21T17:50:00.961802+00:00",
   "totalFeatures": 198,
   "routeFeatures": 6,
   "potentiallyTruncated": false,
@@ -47,17 +47,17 @@
           "conditionDescription": "3 - dry",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1797788673069,
-          "confirmationTime": 1797818268559,
-          "endTime": 4951418268559
+          "updateTime": 1797864052799,
+          "confirmationTime": 1797864052799,
+          "endTime": 4951464052799
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Mostly cloudy. Wind gusts of up to 12 mph are expected.",
-          "updateTime": 1797839634747,
-          "confirmationTime": 1797839634747,
-          "endTime": 1797861234747
+          "additionalData": "Chance of Light Snow Showers. Expect up to a trace of new snow accumulation. Wind gusts of up to 34 mph are expected.",
+          "updateTime": 1797873256843,
+          "confirmationTime": 1797873256843,
+          "endTime": 1797894856843
         }
       ]
     },
@@ -73,17 +73,17 @@
           "conditionDescription": "3 - dry",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1797788673069,
-          "confirmationTime": 1797818268559,
-          "endTime": 4951418268559
+          "updateTime": 1797864052799,
+          "confirmationTime": 1797864052799,
+          "endTime": 4951464052799
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Mostly cloudy. Wind gusts of up to 30 mph are expected.",
-          "updateTime": 1797839634747,
-          "confirmationTime": 1797839634747,
-          "endTime": 1797861234747
+          "additionalData": "Chance of Light Snow Showers. Expect up to a trace of new snow accumulation. Wind gusts of up to 42 mph are expected.",
+          "updateTime": 1797873256843,
+          "confirmationTime": 1797873256843,
+          "endTime": 1797894856843
         }
       ]
     },
@@ -99,17 +99,17 @@
           "conditionDescription": "3 - dry",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1797788673069,
-          "confirmationTime": 1797818268559,
-          "endTime": 4951418268559
+          "updateTime": 1797864052799,
+          "confirmationTime": 1797864052799,
+          "endTime": 4951464052799
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Mostly cloudy. Wind gusts of up to 30 mph are expected.",
-          "updateTime": 1797839634747,
-          "confirmationTime": 1797839634747,
-          "endTime": 1797861234747
+          "additionalData": "Chance of Light Snow Showers. Expect up to a trace of new snow accumulation. Wind gusts of up to 42 mph are expected.",
+          "updateTime": 1797873256843,
+          "confirmationTime": 1797873256843,
+          "endTime": 1797894856843
         }
       ]
     },
@@ -122,20 +122,20 @@
       "secondaryMP": 98.118708545585,
       "currentConditions": [
         {
-          "conditionDescription": "forecast text included",
-          "sourceType": "NDFD",
-          "additionalData": "Mostly cloudy. Wind gusts of up to 57 mph are expected.",
-          "updateTime": 1797839634747,
-          "confirmationTime": 1797839634747,
-          "endTime": 1797861234747
-        },
-        {
           "conditionDescription": "3 - dry",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1797788673069,
-          "confirmationTime": 1797818268559,
-          "endTime": 4951418268559
+          "updateTime": 1797864052799,
+          "confirmationTime": 1797864052799,
+          "endTime": 4951464052799
+        },
+        {
+          "conditionDescription": "forecast text included",
+          "sourceType": "NDFD",
+          "additionalData": "Chance of Light Snow Showers. Expect up to a trace of new snow accumulation. Wind gusts of up to 59 mph are expected.",
+          "updateTime": 1797873256843,
+          "confirmationTime": 1797873256843,
+          "endTime": 1797894856843
         }
       ]
     },
@@ -151,17 +151,17 @@
           "conditionDescription": "3 - dry",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1797788673069,
-          "confirmationTime": 1797818268559,
-          "endTime": 4951418268559
+          "updateTime": 1797864052799,
+          "confirmationTime": 1797864052799,
+          "endTime": 4951464052799
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Mostly cloudy. Wind gusts of up to 32 mph are expected.",
-          "updateTime": 1797839634747,
-          "confirmationTime": 1797839634747,
-          "endTime": 1797861234747
+          "additionalData": "Mostly cloudy. Wind gusts of up to 43 mph are expected.",
+          "updateTime": 1797873256843,
+          "confirmationTime": 1797873256843,
+          "endTime": 1797894856843
         }
       ]
     }
