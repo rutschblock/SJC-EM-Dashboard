@@ -1,13 +1,13 @@
 {
   "changeTracking": {
     "initialized": true,
-    "checkedAt": "2026-12-22T20:47:17.327499+00:00",
+    "checkedAt": "2026-12-22T21:22:25.310695+00:00",
     "changes": [],
-    "previousSuccessAt": "2026-12-22T15:45:04.254054+00:00"
+    "previousSuccessAt": "2026-12-22T20:47:17.327499+00:00"
   },
   "status": "ok",
-  "checkedAt": "2026-12-22T20:47:17.327499+00:00",
-  "lastSuccessAt": "2026-12-22T20:47:17.327499+00:00",
+  "checkedAt": "2026-12-22T21:22:25.310695+00:00",
+  "lastSuccessAt": "2026-12-22T21:22:25.310695+00:00",
   "totalFeatures": 198,
   "routeFeatures": 6,
   "potentiallyTruncated": false,
@@ -47,9 +47,9 @@
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
           "additionalData": "Partly cloudy. Expect up to a trace of new snow accumulation. Wind gusts of up to 33 mph are expected.",
-          "updateTime": 1797970505286,
-          "confirmationTime": 1797970505286,
-          "endTime": 1797992105286
+          "updateTime": 1797974270035,
+          "confirmationTime": 1797974270035,
+          "endTime": 1797995870035
         },
         {
           "conditionDescription": "4 - wet",
@@ -89,9 +89,9 @@
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
           "additionalData": "Slight chance of Light Snow Showers. Expect up to a trace of new snow accumulation. Wind gusts of up to 30 mph are expected.",
-          "updateTime": 1797970505286,
-          "confirmationTime": 1797970505286,
-          "endTime": 1797992105286
+          "updateTime": 1797974270035,
+          "confirmationTime": 1797974270035,
+          "endTime": 1797995870035
         },
         {
           "conditionDescription": "6-8-10 snow, icy, snow packed",
@@ -123,9 +123,9 @@
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
           "additionalData": "Chance of Light Snow Showers. Expect up to a trace of new snow accumulation. Wind gusts of up to 29 mph are expected.",
-          "updateTime": 1797970505286,
-          "confirmationTime": 1797970505286,
-          "endTime": 1797992105286
+          "updateTime": 1797974270035,
+          "confirmationTime": 1797974270035,
+          "endTime": 1797995870035
         }
       ]
     },
@@ -140,10 +140,10 @@
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Likelihood of Light Snow Showers. Expect up to 1 inches of new snow accumulation. Wind gusts of up to 37 mph are expected.",
-          "updateTime": 1797970505286,
-          "confirmationTime": 1797970505286,
-          "endTime": 1797992105286
+          "additionalData": "Chance of Light Snow Showers. Expect up to 1 inches of new snow accumulation. Wind gusts of up to 37 mph are expected.",
+          "updateTime": 1797974270035,
+          "confirmationTime": 1797974270035,
+          "endTime": 1797995870035
         },
         {
           "conditionDescription": "6-8-10 snow, icy, snow packed",
@@ -175,9 +175,9 @@
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
           "additionalData": "Chance of Light Snow Showers. Expect up to 1 inches of new snow accumulation. Wind gusts of up to 28 mph are expected.",
-          "updateTime": 1797970505286,
-          "confirmationTime": 1797970505286,
-          "endTime": 1797992105286
+          "updateTime": 1797974270035,
+          "confirmationTime": 1797974270035,
+          "endTime": 1797995870035
         }
       ]
     }
