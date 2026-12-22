@@ -1,11 +1,11 @@
 {
-  "changed_at": "2026-12-21T21:07:27Z",
+  "changed_at": "2026-12-22T19:24:34Z",
   "check_mode": "daily",
-  "checked_at": "2026-12-21T21:07:27Z",
+  "checked_at": "2026-12-22T19:24:34Z",
   "error": null,
-  "http_last_modified": "Mon, 21 Dec 2026 20:36:27 GMT",
+  "http_last_modified": "Tue, 22 Dec 2026 14:05:13 GMT",
   "packet_updated": null,
-  "sha256": "a7db374b865469bb810a3c35c9b7c48e8302a535598ee7a7448109b3d29aefd7",
+  "sha256": "b54cfbb3d34fc42558c01e859ef909518d40819f8ca5c15efb65bb9fbd577944",
   "status": "ok",
   "trigger_alerts": [],
   "url": "https://www.weather.gov/media/gjt/DssPacket.pdf"
