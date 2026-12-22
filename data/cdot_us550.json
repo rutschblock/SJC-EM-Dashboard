@@ -1,34 +1,13 @@
 {
   "changeTracking": {
     "initialized": true,
-    "checkedAt": "2026-12-22T06:59:05.420925+00:00",
-    "changes": [
-      {
-        "segment": "US 550, between Lime Creek (near Coal Bank Pass) and MP 70 (near Molas Divide)",
-        "type": "report_changed",
-        "detail": "Operator report changed from 3 - dry to 6-9-11 snow, icy spots, snow packed spots"
-      },
-      {
-        "segment": "US 550, between County Road 60B (near Molas Divide) and County Road 8 (near South Red Mountain Pass)",
-        "type": "report_changed",
-        "detail": "Operator report changed from 3 - dry to 6-9-11 snow, icy spots, snow packed spots"
-      },
-      {
-        "segment": "US 550, between South Mineral (near South Red Mountain Pass) and White House Vista Lane (1 mile north of the Ouray area)",
-        "type": "report_changed",
-        "detail": "Operator report changed from 10 - snow packed; 9 - icy spots to 6-9-11 snow, icy spots, snow packed spots"
-      },
-      {
-        "segment": "US 550, between County Road 23 (1 mile north of the Ouray area) and US 50 (Montrose)",
-        "type": "report_changed",
-        "detail": "Operator report changed from 3 - dry to 6-9-11 snow, icy spots, snow packed spots"
-      }
-    ],
-    "previousSuccessAt": "2026-12-22T01:16:43.887085+00:00"
+    "checkedAt": "2026-12-22T07:53:35.964792+00:00",
+    "changes": [],
+    "previousSuccessAt": "2026-12-22T06:59:05.420925+00:00"
   },
   "status": "ok",
-  "checkedAt": "2026-12-22T06:59:05.420925+00:00",
-  "lastSuccessAt": "2026-12-22T06:59:05.420925+00:00",
+  "checkedAt": "2026-12-22T07:53:35.964792+00:00",
+  "lastSuccessAt": "2026-12-22T07:53:35.964792+00:00",
   "totalFeatures": 198,
   "routeFeatures": 6,
   "potentiallyTruncated": false,
@@ -75,10 +54,10 @@
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Chance of Light Snow Showers. Expect up to 2.5 inches of new snow accumulation. Wind gusts of up to 20 mph are expected.",
-          "updateTime": 1797921797231,
-          "confirmationTime": 1797921797231,
-          "endTime": 1797943397231
+          "additionalData": "Chance of Light Snow Showers. Expect up to 2.5 inches of new snow accumulation. Wind gusts of up to 19 mph are expected.",
+          "updateTime": 1797925528382,
+          "confirmationTime": 1797925528382,
+          "endTime": 1797947128382
         }
       ]
     },
@@ -101,10 +80,10 @@
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Chance of Light Snow Showers. Expect up to 3 inches of new snow accumulation. Wind gusts of up to 32 mph are expected.",
-          "updateTime": 1797921797231,
-          "confirmationTime": 1797921797231,
-          "endTime": 1797943397231
+          "additionalData": "Chance of Light Snow Showers. Expect up to 3 inches of new snow accumulation. Wind gusts of up to 29 mph are expected.",
+          "updateTime": 1797925528382,
+          "confirmationTime": 1797925528382,
+          "endTime": 1797947128382
         }
       ]
     },
@@ -117,20 +96,20 @@
       "secondaryMP": 74.88257952888567,
       "currentConditions": [
         {
-          "conditionDescription": "forecast text included",
-          "sourceType": "NDFD",
-          "additionalData": "Chance of Light Snow Showers. Expect up to 3 inches of new snow accumulation. Wind gusts of up to 32 mph are expected.",
-          "updateTime": 1797921797231,
-          "confirmationTime": 1797921797231,
-          "endTime": 1797943397231
-        },
-        {
           "conditionDescription": "6-9-11 snow, icy spots, snow packed spots",
           "sourceType": "OPERATOR",
           "additionalData": null,
           "updateTime": 1797905629523,
           "confirmationTime": 1797919855941,
           "endTime": 4951519855941
+        },
+        {
+          "conditionDescription": "forecast text included",
+          "sourceType": "NDFD",
+          "additionalData": "Chance of Light Snow Showers. Expect up to 3 inches of new snow accumulation. Wind gusts of up to 29 mph are expected.",
+          "updateTime": 1797925528382,
+          "confirmationTime": 1797925528382,
+          "endTime": 1797947128382
         }
       ]
     },
@@ -145,10 +124,10 @@
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Likelihood of Light Snow Showers. Expect up to 4.5 inches of new snow accumulation. Wind gusts of up to 44 mph are expected.",
-          "updateTime": 1797921797231,
-          "confirmationTime": 1797921797231,
-          "endTime": 1797943397231
+          "additionalData": "Likelihood of Light Snow Showers. Expect up to 4.5 inches of new snow accumulation. Wind gusts of up to 21 mph are expected.",
+          "updateTime": 1797925528382,
+          "confirmationTime": 1797925528382,
+          "endTime": 1797947128382
         },
         {
           "conditionDescription": "6-9-11 snow, icy spots, snow packed spots",
@@ -169,20 +148,20 @@
       "secondaryMP": 130.2166222300553,
       "currentConditions": [
         {
-          "conditionDescription": "forecast text included",
-          "sourceType": "NDFD",
-          "additionalData": "Likelihood of Light Snow Showers. Expect up to 5 inches of new snow accumulation. Wind gusts of up to 17 mph are expected.",
-          "updateTime": 1797921797231,
-          "confirmationTime": 1797921797231,
-          "endTime": 1797943397231
-        },
-        {
           "conditionDescription": "6-9-11 snow, icy spots, snow packed spots",
           "sourceType": "OPERATOR",
           "additionalData": null,
           "updateTime": 1797905629523,
           "confirmationTime": 1797919855941,
           "endTime": 4951519855941
+        },
+        {
+          "conditionDescription": "forecast text included",
+          "sourceType": "NDFD",
+          "additionalData": "Likelihood of Light Snow Showers. Expect up to 5 inches of new snow accumulation. Wind gusts of up to 17 mph are expected.",
+          "updateTime": 1797925528382,
+          "confirmationTime": 1797925528382,
+          "endTime": 1797947128382
         }
       ]
     }
