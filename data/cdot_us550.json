@@ -1,13 +1,13 @@
 {
   "changeTracking": {
     "initialized": true,
-    "checkedAt": "2026-12-21T18:49:33.512096+00:00",
+    "checkedAt": "2026-12-22T00:24:03.310652+00:00",
     "changes": [],
-    "previousSuccessAt": "2026-12-21T17:50:00.961802+00:00"
+    "previousSuccessAt": "2026-12-21T18:49:33.512096+00:00"
   },
   "status": "ok",
-  "checkedAt": "2026-12-21T18:49:33.512096+00:00",
-  "lastSuccessAt": "2026-12-21T18:49:33.512096+00:00",
+  "checkedAt": "2026-12-22T00:24:03.310652+00:00",
+  "lastSuccessAt": "2026-12-22T00:24:03.310652+00:00",
   "totalFeatures": 198,
   "routeFeatures": 6,
   "potentiallyTruncated": false,
@@ -54,10 +54,10 @@
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Chance of Light Snow Showers. Expect up to 1 inches of new snow accumulation. Wind gusts of up to 37 mph are expected.",
-          "updateTime": 1797876977327,
-          "confirmationTime": 1797876977327,
-          "endTime": 1797898577327
+          "additionalData": "Expect Moderate Snow Showers. Expect up to 1 inches of new snow accumulation. Wind gusts of up to 37 mph are expected.",
+          "updateTime": 1797895596811,
+          "confirmationTime": 1797895596811,
+          "endTime": 1797917196811
         }
       ]
     },
@@ -80,10 +80,10 @@
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Patchy Blowing Snow.  Likelihood of Light Snow Showers. Expect up to 1.5 inches of new snow accumulation. Wind gusts of up to 43 mph are expected.",
-          "updateTime": 1797876977327,
-          "confirmationTime": 1797876977327,
-          "endTime": 1797898577327
+          "additionalData": "Patchy Blowing Snow. Expect Moderate Snow Showers. Expect up to 1.5 inches of new snow accumulation. Wind gusts of up to 47 mph are expected.",
+          "updateTime": 1797895596811,
+          "confirmationTime": 1797895596811,
+          "endTime": 1797917196811
         }
       ]
     },
@@ -106,10 +106,10 @@
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Patchy Blowing Snow.  Likelihood of Light Snow Showers. Expect up to 1.5 inches of new snow accumulation. Wind gusts of up to 43 mph are expected.",
-          "updateTime": 1797876977327,
-          "confirmationTime": 1797876977327,
-          "endTime": 1797898577327
+          "additionalData": "Patchy Blowing Snow. Expect Moderate Snow Showers. Expect up to 1.5 inches of new snow accumulation. Wind gusts of up to 47 mph are expected.",
+          "updateTime": 1797895596811,
+          "confirmationTime": 1797895596811,
+          "endTime": 1797917196811
         }
       ]
     },
@@ -132,10 +132,10 @@
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Patchy Blowing Snow.  Likelihood of Light Snow Showers. Expect up to 2 inches of new snow accumulation. Wind gusts of up to 60 mph are expected.",
-          "updateTime": 1797876977327,
-          "confirmationTime": 1797876977327,
-          "endTime": 1797898577327
+          "additionalData": "Expect Blowing Snow. Expect Moderate Snow Showers. Expect up to 2 inches of new snow accumulation. Wind gusts of up to 59 mph are expected.",
+          "updateTime": 1797895596811,
+          "confirmationTime": 1797895596811,
+          "endTime": 1797917196811
         }
       ]
     },
@@ -158,10 +158,10 @@
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Chance of Light Snow Showers. Chance of Light Rain Showers. Expect up to a trace of new snow accumulation. Wind gusts of up to 44 mph are expected.",
-          "updateTime": 1797876977327,
-          "confirmationTime": 1797876977327,
-          "endTime": 1797898577327
+          "additionalData": "Expect Moderate Snow Showers. Expect up to a trace of new snow accumulation. Wind gusts of up to 42 mph are expected.",
+          "updateTime": 1797895596811,
+          "confirmationTime": 1797895596811,
+          "endTime": 1797917196811
         }
       ]
     }
