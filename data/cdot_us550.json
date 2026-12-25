@@ -1,19 +1,13 @@
 {
   "changeTracking": {
     "initialized": true,
-    "checkedAt": "2026-12-25T08:52:05.896663+00:00",
-    "changes": [
-      {
-        "segment": "US 550, between County Road 23 (1 mile north of the Ouray area) and US 50 (Montrose)",
-        "type": "report_changed",
-        "detail": "Operator report changed from 4 - wet; 9 - icy spots to 3 - dry; 9 - icy spots"
-      }
-    ],
-    "previousSuccessAt": "2026-12-25T01:42:58.052497+00:00"
+    "checkedAt": "2026-12-25T08:53:30.886144+00:00",
+    "changes": [],
+    "previousSuccessAt": "2026-12-25T08:52:05.896663+00:00"
   },
   "status": "ok",
-  "checkedAt": "2026-12-25T08:52:05.896663+00:00",
-  "lastSuccessAt": "2026-12-25T08:52:05.896663+00:00",
+  "checkedAt": "2026-12-25T08:53:30.886144+00:00",
+  "lastSuccessAt": "2026-12-25T08:53:30.886144+00:00",
   "totalFeatures": 198,
   "routeFeatures": 6,
   "potentiallyTruncated": false,
