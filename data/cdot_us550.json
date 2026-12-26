@@ -1,24 +1,13 @@
 {
   "changeTracking": {
     "initialized": true,
-    "checkedAt": "2026-12-26T14:49:54.110747+00:00",
-    "changes": [
-      {
-        "segment": "US 550, between South Mineral (near South Red Mountain Pass) and White House Vista Lane (1 mile north of the Ouray area)",
-        "type": "report_changed",
-        "detail": "Operator report changed from 3 - dry; 9 - icy spots to 4s-9 - wet in areas, icy spots"
-      },
-      {
-        "segment": "US 550, between County Road 23 (1 mile north of the Ouray area) and US 50 (Montrose)",
-        "type": "report_changed",
-        "detail": "Operator report changed from 3 - dry; 9 - icy spots to 4s-9 - wet in areas, icy spots"
-      }
-    ],
-    "previousSuccessAt": "2026-12-26T08:31:24.113712+00:00"
+    "checkedAt": "2026-12-26T15:13:17.110078+00:00",
+    "changes": [],
+    "previousSuccessAt": "2026-12-26T14:49:54.110747+00:00"
   },
   "status": "ok",
-  "checkedAt": "2026-12-26T14:49:54.110747+00:00",
-  "lastSuccessAt": "2026-12-26T14:49:54.110747+00:00",
+  "checkedAt": "2026-12-26T15:13:17.110078+00:00",
+  "lastSuccessAt": "2026-12-26T15:13:17.110078+00:00",
   "totalFeatures": 198,
   "routeFeatures": 6,
   "potentiallyTruncated": false,
