@@ -1,19 +1,13 @@
 {
   "changeTracking": {
     "initialized": true,
-    "checkedAt": "2026-12-27T02:24:51.282619+00:00",
-    "changes": [
-      {
-        "segment": "US 550, between Animas View Drive (near Durango) and Lime Creek Road (near Coal Bank Pass)",
-        "type": "report_changed",
-        "detail": "Operator report changed from 3 - dry to 3 - dry; 4s - wet in areas"
-      }
-    ],
-    "previousSuccessAt": "2026-12-26T23:34:39.192927+00:00"
+    "checkedAt": "2026-12-27T02:49:13.355048+00:00",
+    "changes": [],
+    "previousSuccessAt": "2026-12-27T02:24:51.282619+00:00"
   },
   "status": "ok",
-  "checkedAt": "2026-12-27T02:24:51.282619+00:00",
-  "lastSuccessAt": "2026-12-27T02:24:51.282619+00:00",
+  "checkedAt": "2026-12-27T02:49:13.355048+00:00",
+  "lastSuccessAt": "2026-12-27T02:49:13.355048+00:00",
   "totalFeatures": 198,
   "routeFeatures": 6,
   "potentiallyTruncated": false,
