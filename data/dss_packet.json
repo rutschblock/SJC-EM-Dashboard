@@ -1,12 +1,12 @@
 {
-  "changed_at": "2026-12-22T19:24:34Z",
+  "changed_at": "2027-01-01T19:56:29Z",
   "check_mode": "daily",
-  "checked_at": "2026-12-31T19:55:49Z",
-  "error": "The read operation timed out",
-  "http_last_modified": "Tue, 22 Dec 2026 14:05:13 GMT",
+  "checked_at": "2027-01-01T19:56:29Z",
+  "error": null,
+  "http_last_modified": "Fri, 01 Jan 2027 14:56:21 GMT",
   "packet_updated": null,
-  "sha256": "b54cfbb3d34fc42558c01e859ef909518d40819f8ca5c15efb65bb9fbd577944",
-  "status": "error",
+  "sha256": "d72afd7770b12c4d5e05659f1ffcf3605d558b823adb080c75557c5c0c0ae368",
+  "status": "ok",
   "trigger_alerts": [],
   "url": "https://www.weather.gov/media/gjt/DssPacket.pdf"
 }
