@@ -1,13 +1,13 @@
 {
   "changeTracking": {
     "initialized": true,
-    "checkedAt": "2027-01-02T02:37:52.045247+00:00",
+    "checkedAt": "2027-01-02T05:51:12.527666+00:00",
     "changes": [],
-    "previousSuccessAt": "2027-01-02T00:01:09.035168+00:00"
+    "previousSuccessAt": "2027-01-02T02:37:52.045247+00:00"
   },
   "status": "ok",
-  "checkedAt": "2027-01-02T02:37:52.045247+00:00",
-  "lastSuccessAt": "2027-01-02T02:37:52.045247+00:00",
+  "checkedAt": "2027-01-02T05:51:12.527666+00:00",
+  "lastSuccessAt": "2027-01-02T05:51:12.527666+00:00",
   "totalFeatures": 198,
   "routeFeatures": 6,
   "potentiallyTruncated": false,
@@ -54,10 +54,10 @@
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Mostly clear. Wind gusts of up to 18 mph are expected.",
-          "updateTime": 1798855943693,
-          "confirmationTime": 1798855943693,
-          "endTime": 1798877543693
+          "additionalData": "Likelihood of Light Snow Showers. Expect up to a trace of new snow accumulation. Wind gusts of up to 25 mph are expected.",
+          "updateTime": 1798867093389,
+          "confirmationTime": 1798867093389,
+          "endTime": 1798888693389
         }
       ]
     },
@@ -80,10 +80,10 @@
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Mostly clear. Wind gusts of up to 30 mph are expected.",
-          "updateTime": 1798855943693,
-          "confirmationTime": 1798855943693,
-          "endTime": 1798877543693
+          "additionalData": "Expect Blowing Snow.  Likelihood of Light Snow Showers. Expect up to a trace of new snow accumulation. Wind gusts of up to 36 mph are expected.",
+          "updateTime": 1798867093389,
+          "confirmationTime": 1798867093389,
+          "endTime": 1798888693389
         }
       ]
     },
@@ -106,10 +106,10 @@
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Mostly clear. Wind gusts of up to 30 mph are expected.",
-          "updateTime": 1798855943693,
-          "confirmationTime": 1798855943693,
-          "endTime": 1798877543693
+          "additionalData": "Expect Blowing Snow.  Likelihood of Light Snow Showers. Expect up to a trace of new snow accumulation. Wind gusts of up to 36 mph are expected.",
+          "updateTime": 1798867093389,
+          "confirmationTime": 1798867093389,
+          "endTime": 1798888693389
         }
       ]
     },
@@ -122,20 +122,20 @@
       "secondaryMP": 98.118708545585,
       "currentConditions": [
         {
+          "conditionDescription": "forecast text included",
+          "sourceType": "NDFD",
+          "additionalData": "Expect Blowing Snow.  Likelihood of Light Snow Showers. Expect up to a trace of new snow accumulation. Wind gusts of up to 55 mph are expected.",
+          "updateTime": 1798867093389,
+          "confirmationTime": 1798867093389,
+          "endTime": 1798888693389
+        },
+        {
           "conditionDescription": "3 - dry",
           "sourceType": "OPERATOR",
           "additionalData": null,
           "updateTime": 1798829326128,
           "confirmationTime": 1798836991508,
           "endTime": 4952436991508
-        },
-        {
-          "conditionDescription": "forecast text included",
-          "sourceType": "NDFD",
-          "additionalData": "Mostly clear. Wind gusts of up to 50 mph are expected.",
-          "updateTime": 1798855943693,
-          "confirmationTime": 1798855943693,
-          "endTime": 1798877543693
         }
       ]
     },
@@ -158,10 +158,10 @@
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Mostly clear. Wind gusts of up to 33 mph are expected.",
-          "updateTime": 1798855943693,
-          "confirmationTime": 1798855943693,
-          "endTime": 1798877543693
+          "additionalData": "Likelihood of Light Snow Showers. Wind gusts of up to 37 mph are expected.",
+          "updateTime": 1798867093389,
+          "confirmationTime": 1798867093389,
+          "endTime": 1798888693389
         }
       ]
     }
