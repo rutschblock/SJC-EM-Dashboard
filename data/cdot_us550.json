@@ -1,13 +1,19 @@
 {
   "changeTracking": {
     "initialized": true,
-    "checkedAt": "2027-01-02T13:27:58.125679+00:00",
-    "changes": [],
-    "previousSuccessAt": "2027-01-02T10:09:56.171262+00:00"
+    "checkedAt": "2027-01-02T17:02:38.482045+00:00",
+    "changes": [
+      {
+        "segment": "US 550, between South Mineral (near South Red Mountain Pass) and White House Vista Lane (1 mile north of the Ouray area)",
+        "type": "report_changed",
+        "detail": "Operator report changed from 3 - dry to 1-22-25 - high wind, blowing snow, adverse conditions; 6 - snow"
+      }
+    ],
+    "previousSuccessAt": "2027-01-02T13:27:58.125679+00:00"
   },
   "status": "ok",
-  "checkedAt": "2027-01-02T13:27:58.125679+00:00",
-  "lastSuccessAt": "2027-01-02T13:27:58.125679+00:00",
+  "checkedAt": "2027-01-02T17:02:38.482045+00:00",
+  "lastSuccessAt": "2027-01-02T17:02:38.482045+00:00",
   "totalFeatures": 198,
   "routeFeatures": 6,
   "potentiallyTruncated": false,
@@ -48,16 +54,16 @@
           "sourceType": "OPERATOR",
           "additionalData": null,
           "updateTime": 1798869937949,
-          "confirmationTime": 1798886691763,
-          "endTime": 4952486691763
+          "confirmationTime": 1798898828057,
+          "endTime": 4952498828057
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Expect Moderate Snow Showers. Expect Light Rain Showers. Expect up to 9.5 inches of new snow accumulation. Wind gusts of up to 28 mph are expected.",
-          "updateTime": 1798893194548,
-          "confirmationTime": 1798893194548,
-          "endTime": 1798914794548
+          "additionalData": "Expect Moderate Snow Showers. Expect up to 9.5 inches of new snow accumulation. Wind gusts of up to 28 mph are expected.",
+          "updateTime": 1798908110295,
+          "confirmationTime": 1798908110295,
+          "endTime": 1798929710295
         }
       ]
     },
@@ -74,16 +80,16 @@
           "sourceType": "OPERATOR",
           "additionalData": null,
           "updateTime": 1798869937949,
-          "confirmationTime": 1798886691763,
-          "endTime": 4952486691763
+          "confirmationTime": 1798898828057,
+          "endTime": 4952498828057
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Expect Moderate Snow Showers. Expect up to 12.5 inches of new snow accumulation. Wind gusts of up to 38 mph are expected.",
-          "updateTime": 1798893194548,
-          "confirmationTime": 1798893194548,
-          "endTime": 1798914794548
+          "additionalData": "Expect Moderate Snow Showers. Expect up to 12.5 inches of new snow accumulation. Wind gusts of up to 34 mph are expected.",
+          "updateTime": 1798908110295,
+          "confirmationTime": 1798908110295,
+          "endTime": 1798929710295
         }
       ]
     },
@@ -100,16 +106,16 @@
           "sourceType": "OPERATOR",
           "additionalData": null,
           "updateTime": 1798869937949,
-          "confirmationTime": 1798886691763,
-          "endTime": 4952486691763
+          "confirmationTime": 1798898828057,
+          "endTime": 4952498828057
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Expect Moderate Snow Showers. Expect up to 11 inches of new snow accumulation. Wind gusts of up to 38 mph are expected.",
-          "updateTime": 1798893194548,
-          "confirmationTime": 1798893194548,
-          "endTime": 1798914794548
+          "additionalData": "Expect Moderate Snow Showers. Expect up to 10.5 inches of new snow accumulation. Wind gusts of up to 34 mph are expected.",
+          "updateTime": 1798908110295,
+          "confirmationTime": 1798908110295,
+          "endTime": 1798929710295
         }
       ]
     },
@@ -122,20 +128,28 @@
       "secondaryMP": 98.118708545585,
       "currentConditions": [
         {
-          "conditionDescription": "3 - dry",
+          "conditionDescription": "1-22-25 - high wind, blowing snow, adverse conditions",
           "sourceType": "OPERATOR",
           "additionalData": null,
-          "updateTime": 1798869937949,
-          "confirmationTime": 1798886691763,
-          "endTime": 4952486691763
+          "updateTime": 1798900268334,
+          "confirmationTime": 1798900268334,
+          "endTime": 4952500268334
+        },
+        {
+          "conditionDescription": "6 - snow",
+          "sourceType": "OPERATOR",
+          "additionalData": null,
+          "updateTime": 1798900268334,
+          "confirmationTime": 1798900268334,
+          "endTime": 4952500268334
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Expect Blowing Snow. Expect Moderate Snow Showers. Expect up to 10.5 inches of new snow accumulation. Wind gusts of up to 55 mph are expected.",
-          "updateTime": 1798893194548,
-          "confirmationTime": 1798893194548,
-          "endTime": 1798914794548
+          "additionalData": "Areas of Blowing Snow. Expect Moderate Snow Showers. Expect up to 10 inches of new snow accumulation. Wind gusts of up to 47 mph are expected.",
+          "updateTime": 1798908110295,
+          "confirmationTime": 1798908110295,
+          "endTime": 1798929710295
         }
       ]
     },
@@ -152,16 +166,16 @@
           "sourceType": "OPERATOR",
           "additionalData": null,
           "updateTime": 1798869937949,
-          "confirmationTime": 1798886691763,
-          "endTime": 4952486691763
+          "confirmationTime": 1798898828057,
+          "endTime": 4952498828057
         },
         {
           "conditionDescription": "forecast text included",
           "sourceType": "NDFD",
-          "additionalData": "Expect Light Snow Showers.  Likelihood of Light Rain Showers. Expect up to 2 inches of new snow accumulation. Wind gusts of up to 38 mph are expected.",
-          "updateTime": 1798893194548,
-          "confirmationTime": 1798893194548,
-          "endTime": 1798914794548
+          "additionalData": "Likelihood of Light Snow Showers.  Likelihood of Light Rain Showers. Expect up to 2 inches of new snow accumulation. Wind gusts of up to 29 mph are expected.",
+          "updateTime": 1798908110295,
+          "confirmationTime": 1798908110295,
+          "endTime": 1798929710295
         }
       ]
     }
